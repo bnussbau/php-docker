@@ -34,9 +34,9 @@ USER www-data
 
 WORKDIR /var/www/html
 
-COPY --chown=www-data:www-data ./etc/s6-overlay/s6-rc.d/laravel-queue /etc/s6-overlay/s6-rc.d/laravel-queue
-COPY --chown=www-data:www-data ./etc/s6-overlay/s6-rc.d/laravel-scheduler /etc/s6-overlay/s6-rc.d/laravel-scheduler
-COPY --chown=www-data:www-data ./etc/s6-overlay/s6-rc.d/user/contents.d /etc/s6-overlay/s6-rc.d/user/contents.d
+COPY --chown=www-data:www-data ./etc/s6-overlay/user-bundles.d/laravel-queue /etc/s6-overlay/user-bundles.d/laravel-queue
+COPY --chown=www-data:www-data ./etc/s6-overlay/user-bundles.d/laravel-scheduler /etc/s6-overlay/user-bundles.d/laravel-scheduler
+COPY --chown=www-data:www-data ./etc/s6-overlay/user-bundles.d/user/contents.d /etc/s6-overlay/user-bundles.d/user/contents.d
 
 # Standardport für Nginx und PHP-FPM
 EXPOSE 8080
