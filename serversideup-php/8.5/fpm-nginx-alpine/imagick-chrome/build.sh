@@ -1,0 +1,2 @@
+#docker buildx build --platform linux/arm64,linux/amd64 --tag bnussbau/serversideup-php:8.5-fpm-nginx-alpine-imagick-chromium .
+docker buildx build --push --platform linux/arm64,linux/amd64 --tag bnussbau/serversideup-php:8.5-fpm-nginx-alpine-imagick-chromium .
