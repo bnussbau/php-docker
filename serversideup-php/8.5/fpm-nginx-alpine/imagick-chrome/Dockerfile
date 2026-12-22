@@ -28,7 +28,7 @@ ENV PUPPETEER_EXECUTABLE_PATH=/usr/bin/chromium
 ENV PUPPETEER_DOCKER=1
 
 # Restrict PHP-FPM to localhost
-RUN printf '%s\n' '[www]' 'listen = 127.0.0.1:9000' > /usr/local/etc/php-fpm.d/zz-larapaper.conf
+RUN printf '%s\n' '[www]' 'listen = 127.0.0.1:9000' > /usr/local/etc/php-fpm.d/zz-localhost-bind.conf
 
 # Install PHP extensions
 RUN install-php-extensions imagick intl
